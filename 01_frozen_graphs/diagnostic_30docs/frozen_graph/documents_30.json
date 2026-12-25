@@ -1,0 +1,272 @@
+[
+  {
+    "doc_id": "D01",
+    "key": "qa_QAEDU01",
+    "title": "盐菟丝子",
+    "url": "https://zypz.ahtcm.edu.cn/info/1077/2357.htm",
+    "source_sha256": "dc882b3956fa0cf163229c65a01ed307aa5e787015ce351b300edc344b39ddfe",
+    "family": "安徽中医药大学炮制基地产业化技术说明",
+    "text_sha256": "d2c0b910755442708f99fe64475039e71dc6c300b2ed3a71830ef8b0a2481439"
+  },
+  {
+    "doc_id": "D02",
+    "key": "qa_QAEDU02",
+    "title": "熟地黄",
+    "url": "https://zypz.ahtcm.edu.cn/info/1077/2347.htm",
+    "source_sha256": "292e039156c443ad06a7c0cee54f0fdb8ad65670834e6e1ac88e897453419bfb",
+    "family": "安徽中医药大学炮制基地产业化技术说明",
+    "text_sha256": "668e06ed72a7f244af4ee131805ac81cce7be4693a52212d70fe27a886696de4"
+  },
+  {
+    "doc_id": "D03",
+    "key": "qa_QAEDU03",
+    "title": "砂烫鸡内金",
+    "url": "https://zypz.ahtcm.edu.cn/info/1077/2337.htm",
+    "source_sha256": "0ad4de6f33c0d783813b96c922e1f6479e00be86e829e3062e6ac04d60ce91d9",
+    "family": "安徽中医药大学炮制基地产业化技术说明",
+    "text_sha256": "a27dbc321eadb6ae96135c0121f032e4cdac77db968cd3b163892869ecf48488"
+  },
+  {
+    "doc_id": "D04",
+    "key": "qa_QAEDU04",
+    "title": "桔梗双飞片桔梗双飞片为一",
+    "url": "https://zypz.ahtcm.edu.cn/info/1077/2327.htm",
+    "source_sha256": "a267bb0b16517f4453867e608abb9ae263c638ed1a56ceee74b24621dde86908",
+    "family": "安徽中医药大学炮制基地产业化技术说明",
+    "text_sha256": "db1ac928909a6d71b3a4644e81a4dfee05e4c447275c38bbc4ef9e38236ae08c"
+  },
+  {
+    "doc_id": "D05",
+    "key": "qa_QAEDU05",
+    "title": "黄精",
+    "url": "https://zypz.ahtcm.edu.cn/info/1077/2307.htm",
+    "source_sha256": "415d51289ac921a835029ee8d19fb11eb0fa36a09b79b364973dd15de4171225",
+    "family": "安徽中医药大学炮制基地产业化技术说明",
+    "text_sha256": "482545c6642d1b5cbe2e88385325bf68ffc8f260a7f0f108f7c4d87de90b9128"
+  },
+  {
+    "doc_id": "D06",
+    "key": "qa_QAEDU06",
+    "title": "甘草汁煮远志",
+    "url": "https://zypz.ahtcm.edu.cn/info/1077/2297.htm",
+    "source_sha256": "f3609932fc25085c48eabb6d910cf6809b9516587042ca4c50340df328083ddd",
+    "family": "安徽中医药大学炮制基地产业化技术说明",
+    "text_sha256": "33197fbb256a99c6388d2dc61d954b0c9328ac53c8a716e05e53c26989c33ad8"
+  },
+  {
+    "doc_id": "D07",
+    "key": "qa_QAEDU07",
+    "title": "麸炒白术",
+    "url": "https://zypz.ahtcm.edu.cn/info/1077/2287.htm",
+    "source_sha256": "237689ed3e7429fecff52cf01b706eb48b5bcd3377e34dca5480ddb48bac362f",
+    "family": "安徽中医药大学炮制基地产业化技术说明",
+    "text_sha256": "55491c04e5b54006d0f968a46addf5490b40a5ce3b5d2d102ab2de624d1f0ee1"
+  },
+  {
+    "doc_id": "D08",
+    "key": "qa_QAEDU08",
+    "title": "川续断阴阳片首先取净选后",
+    "url": "https://zypz.ahtcm.edu.cn/info/1077/2277.htm",
+    "source_sha256": "e6d71cdd18f57d1183745b57c399b0bf5c4a9be88e88f18fdc477bed3c6d51d6",
+    "family": "安徽中医药大学炮制基地产业化技术说明",
+    "text_sha256": "a32184f1a9a09c3dd57b3680d51ab5423c52fb6a06d47098c31ab9d92efafa50"
+  },
+  {
+    "doc_id": "D09",
+    "key": "qa_QAEDU09",
+    "title": "炒酸枣仁",
+    "url": "https://zypz.ahtcm.edu.cn/info/1077/2257.htm",
+    "source_sha256": "e31bc9b7e98e762cd13a98bea3ffbf1472d424409097716a00e84dcb35e81e2e",
+    "family": "安徽中医药大学炮制基地产业化技术说明",
+    "text_sha256": "50ab102a286482f4a37eb8068cfba96c8654014270ba361067f95353735c8b33"
+  },
+  {
+    "doc_id": "D10",
+    "key": "qa_QAEDU10",
+    "title": "炒苦杏仁",
+    "url": "https://zypz.ahtcm.edu.cn/info/1077/2247.htm",
+    "source_sha256": "ad078f5b2db437249f59cd559342844ad56b36fd671b078ed340c15a5f05ec0d",
+    "family": "安徽中医药大学炮制基地产业化技术说明",
+    "text_sha256": "253d5ca6a728db75b9b9cea1426cb81273b227f52cfee2b3d89157136dd43f27"
+  },
+  {
+    "doc_id": "D11",
+    "key": "qa_QAEDU11",
+    "title": "燀桃仁",
+    "url": "https://zypz.ahtcm.edu.cn/info/1077/2237.htm",
+    "source_sha256": "71c9b3148dcaf1d00380555665a24af279c98eba81fb1342fc8818ee708637d2",
+    "family": "安徽中医药大学炮制基地产业化技术说明",
+    "text_sha256": "0c20596551a37c8f875e32252a0dde3b6c5c7cee3e2cc8a5580df350ef5f6937"
+  },
+  {
+    "doc_id": "D12",
+    "key": "qa_QAEDU12",
+    "title": "北柴胡",
+    "url": "https://zypz.ahtcm.edu.cn/info/1077/2157.htm",
+    "source_sha256": "cafae1b0e281d4a215ce812d3043f70b18f88be9f9b50dfd8f4638c018dc47e6",
+    "family": "安徽中医药大学炮制基地产业化技术说明",
+    "text_sha256": "3dde40faee727df0cebc3d928208b1bf0754dbff53c0410fad4cbae8a77a0f9f"
+  },
+  {
+    "doc_id": "D13",
+    "key": "rel_07bd05c999b288",
+    "title": "之日日換水日足取焙為",
+    "url": "https://raw.githubusercontent.com/kanripo/KR3e0079/7bb110cbd8a38987165736f028d01301c560e8a9/KR3e0079_047.txt",
+    "source_sha256": "3f99e81ba28a13cd1c2a49d9e7a7fd1cff9b3b7e0f0d4847347fa5a4cb2365e7",
+    "family": "本草纲目",
+    "text_sha256": "8ef24121e12285943143b588ddd48c611c879d290868b4ba64f4c2433170147e"
+  },
+  {
+    "doc_id": "D14",
+    "key": "rel_0b369cc762e1cb",
+    "title": "質有斬關奪將之氣能引",
+    "url": "https://raw.githubusercontent.com/kanripo/KR3e0079/7bb110cbd8a38987165736f028d01301c560e8a9/KR3e0079_047.txt",
+    "source_sha256": "3f99e81ba28a13cd1c2a49d9e7a7fd1cff9b3b7e0f0d4847347fa5a4cb2365e7",
+    "family": "本草纲目",
+    "text_sha256": "1c739521136042735e32c9218017738311e3a404f9b1c661923ebd8914cf1ff4"
+  },
+  {
+    "doc_id": "D15",
+    "key": "rel_0f406f17577273",
+    "title": "止用黄連四十九箇塩梅",
+    "url": "https://raw.githubusercontent.com/kanripo/KR3e0079/7bb110cbd8a38987165736f028d01301c560e8a9/KR3e0079_039.txt",
+    "source_sha256": "aebac3e2fff5681a3d8c2d342b8e97497cdeee584ab8609455f90d2237a57714",
+    "family": "本草纲目",
+    "text_sha256": "941e8ad5001b1eec1cc5d26ae6e23c4369cc7f3e7775d2dcef9360489d3ef832"
+  },
+  {
+    "doc_id": "D16",
+    "key": "rel_1d68a561352efa",
+    "title": "或更於上炙二七壯本草",
+    "url": "https://raw.githubusercontent.com/kanripo/KR3e0079/7bb110cbd8a38987165736f028d01301c560e8a9/KR3e0079_047.txt",
+    "source_sha256": "3f99e81ba28a13cd1c2a49d9e7a7fd1cff9b3b7e0f0d4847347fa5a4cb2365e7",
+    "family": "本草纲目",
+    "text_sha256": "ae34e44f44a2c3ac5b4c3eb5377ad421f613bfc1ef5609b51b37168460545df4"
+  },
+  {
+    "doc_id": "D17",
+    "key": "rel_1fc6a203ae2f22",
+    "title": "小指内耳中去聾去皮炮",
+    "url": "https://raw.githubusercontent.com/kanripo/KR5c0165/629d2b961cec1a60c6b5b46ea0cf7b6f01d3896a/KR5c0165_016.txt",
+    "source_sha256": "0e0d05b8d790c5d9434b1b21f31306e84b81417b37e54d3a33e10dc9277af8ff",
+    "family": "图经衍义本草",
+    "text_sha256": "44a97ae06b485c4b3a92f30be443fa9ee9362a1f9ec0bcfa6297fccfa6a2a70a"
+  },
+  {
+    "doc_id": "D18",
+    "key": "rel_212728c191a2c2",
+    "title": "中痛者去黄芩加芍藥心",
+    "url": "https://raw.githubusercontent.com/kanripo/KR3e0079/7bb110cbd8a38987165736f028d01301c560e8a9/KR3e0079_039.txt",
+    "source_sha256": "aebac3e2fff5681a3d8c2d342b8e97497cdeee584ab8609455f90d2237a57714",
+    "family": "本草纲目",
+    "text_sha256": "4869781572a95bd62f361556125ba9896e3bc34e72c3e46dcf62bf15f254e633"
+  },
+  {
+    "doc_id": "D19",
+    "key": "rel_3c8c9e9f962bd6",
+    "title": "兩水三升半漬一宿平旦",
+    "url": "https://raw.githubusercontent.com/kanripo/KR5c0165/629d2b961cec1a60c6b5b46ea0cf7b6f01d3896a/KR5c0165_016.txt",
+    "source_sha256": "0e0d05b8d790c5d9434b1b21f31306e84b81417b37e54d3a33e10dc9277af8ff",
+    "family": "图经衍义本草",
+    "text_sha256": "57cf5d50478cf17967d7e1c757e56986336b7f20f6ad121615ef8bed4e791560"
+  },
+  {
+    "doc_id": "D20",
+    "key": "rel_4143f8705e5fee",
+    "title": "黄連治下血用黄連大蒜",
+    "url": "https://raw.githubusercontent.com/kanripo/KR3e0079/7bb110cbd8a38987165736f028d01301c560e8a9/KR3e0079_039.txt",
+    "source_sha256": "aebac3e2fff5681a3d8c2d342b8e97497cdeee584ab8609455f90d2237a57714",
+    "family": "本草纲目",
+    "text_sha256": "8dbc023660ad85d41b2a6559bdb3d8dc72f717455025b5a4d06e12b7046bcbe0"
+  },
+  {
+    "doc_id": "D21",
+    "key": "rel_701e44737d7093",
+    "title": "良頌曰今河陜州郡多有",
+    "url": "https://raw.githubusercontent.com/kanripo/KR3e0079/7bb110cbd8a38987165736f028d01301c560e8a9/KR3e0079_039.txt",
+    "source_sha256": "aebac3e2fff5681a3d8c2d342b8e97497cdeee584ab8609455f90d2237a57714",
+    "family": "本草纲目",
+    "text_sha256": "ef0b3c89617e29ea219c3de5c7ca08e295c98ab0af28858ad5b57e38100639eb"
+  },
+  {
+    "doc_id": "D22",
+    "key": "rel_8356d8d5981c10",
+    "title": "煩渴大驚除水利骨調胃",
+    "url": "https://raw.githubusercontent.com/kanripo/KR5c0165/629d2b961cec1a60c6b5b46ea0cf7b6f01d3896a/KR5c0165_010.txt",
+    "source_sha256": "2efe04e48f2ac58492b942437c48d22d537b89980e42a1e09cdff915fac346ca",
+    "family": "图经衍义本草",
+    "text_sha256": "a7f9ada1a5134426a27bffe56b70c7830fd88ca06dff8fb578dd6dbfbdecb04c"
+  },
+  {
+    "doc_id": "D23",
+    "key": "rel_8eda795d1e2926",
+    "title": "盈握者為勝漏藍側子則",
+    "url": "https://raw.githubusercontent.com/kanripo/KR3e0079/7bb110cbd8a38987165736f028d01301c560e8a9/KR3e0079_047.txt",
+    "source_sha256": "3f99e81ba28a13cd1c2a49d9e7a7fd1cff9b3b7e0f0d4847347fa5a4cb2365e7",
+    "family": "本草纲目",
+    "text_sha256": "3011ea69d2d1133de978eb889ca120dc4db4f6ab263760e377d0b2645358ac9b"
+  },
+  {
+    "doc_id": "D24",
+    "key": "rel_bbbea457b1175f",
+    "title": "澧州者為勝今雖吳蜀皆",
+    "url": "https://raw.githubusercontent.com/kanripo/KR3e0079/7bb110cbd8a38987165736f028d01301c560e8a9/KR3e0079_039.txt",
+    "source_sha256": "aebac3e2fff5681a3d8c2d342b8e97497cdeee584ab8609455f90d2237a57714",
+    "family": "本草纲目",
+    "text_sha256": "71133a94820081219e4a83e23150ee9b9e33fb25af0634afed6ac50c9608c4d2"
+  },
+  {
+    "doc_id": "D25",
+    "key": "rel_c22a3672f86dbd",
+    "title": "煎和蜜服日六七服量其",
+    "url": "https://raw.githubusercontent.com/kanripo/KR5c0165/629d2b961cec1a60c6b5b46ea0cf7b6f01d3896a/KR5c0165_010.txt",
+    "source_sha256": "2efe04e48f2ac58492b942437c48d22d537b89980e42a1e09cdff915fac346ca",
+    "family": "图经衍义本草",
+    "text_sha256": "1e5f15518d925eacd79bc1ef18754212e57f2dd252edf83477d809694404697a"
+  },
+  {
+    "doc_id": "D26",
+    "key": "rel_cf8b9eb0ca7bf4",
+    "title": "心火若脾胃氣虚不能轉",
+    "url": "https://raw.githubusercontent.com/kanripo/KR3e0079/7bb110cbd8a38987165736f028d01301c560e8a9/KR3e0079_039.txt",
+    "source_sha256": "aebac3e2fff5681a3d8c2d342b8e97497cdeee584ab8609455f90d2237a57714",
+    "family": "本草纲目",
+    "text_sha256": "41901a6b1e30e061e398a7fd68979604fe255a0c315b728d7144527a02b0c450"
+  },
+  {
+    "doc_id": "D27",
+    "key": "rel_e41b57e6d3d8c0",
+    "title": "可乆服苦藥使心有所偏",
+    "url": "https://raw.githubusercontent.com/kanripo/KR3e0079/7bb110cbd8a38987165736f028d01301c560e8a9/KR3e0079_039.txt",
+    "source_sha256": "aebac3e2fff5681a3d8c2d342b8e97497cdeee584ab8609455f90d2237a57714",
+    "family": "本草纲目",
+    "text_sha256": "3a6a655b6d714431e378dce4a4371f7722c8f91d51c1b1552dc45d287a0c8d3e"
+  },
+  {
+    "doc_id": "D28",
+    "key": "rel_f0e5ad8d8488f9",
+    "title": "有錦文亦呼為土大黄時",
+    "url": "https://raw.githubusercontent.com/kanripo/KR3e0079/7bb110cbd8a38987165736f028d01301c560e8a9/KR3e0079_047.txt",
+    "source_sha256": "3f99e81ba28a13cd1c2a49d9e7a7fd1cff9b3b7e0f0d4847347fa5a4cb2365e7",
+    "family": "本草纲目",
+    "text_sha256": "ec5f65bad5dcd657937a9d3db54efb41c3014c317afe599227a69903ab9532a9"
+  },
+  {
+    "doc_id": "D29",
+    "key": "rel_f503f72c07a4a2",
+    "title": "心下痞滿元素下痢赤白",
+    "url": "https://raw.githubusercontent.com/kanripo/KR3e0079/7bb110cbd8a38987165736f028d01301c560e8a9/KR3e0079_047.txt",
+    "source_sha256": "3f99e81ba28a13cd1c2a49d9e7a7fd1cff9b3b7e0f0d4847347fa5a4cb2365e7",
+    "family": "本草纲目",
+    "text_sha256": "6b3f1e7b11e57531525bd1b0d6872dfaecbb24ac28e1980219e9dab9f8650c97"
+  },
+  {
+    "doc_id": "D30",
+    "key": "rel_f7671d6e8e1cd3",
+    "title": "膿治乳癰發背大明凉心",
+    "url": "https://raw.githubusercontent.com/kanripo/KR3e0079/7bb110cbd8a38987165736f028d01301c560e8a9/KR3e0079_039.txt",
+    "source_sha256": "aebac3e2fff5681a3d8c2d342b8e97497cdeee584ab8609455f90d2237a57714",
+    "family": "本草纲目",
+    "text_sha256": "f98c23e1c4038be35c1b879b4e901ea15a7f3d5a44607b873659b9e317bfc4bc"
+  }
+]

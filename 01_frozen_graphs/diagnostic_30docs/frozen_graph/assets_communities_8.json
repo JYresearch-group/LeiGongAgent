@@ -1,0 +1,56 @@
+{
+  "groups": [
+    [
+      "qa_QAEDU01",
+      "qa_QAEDU07",
+      "qa_QAEDU09",
+      "qa_QAEDU10"
+    ],
+    [
+      "qa_QAEDU02",
+      "qa_QAEDU03",
+      "qa_QAEDU04",
+      "qa_QAEDU06",
+      "qa_QAEDU08",
+      "qa_QAEDU11",
+      "qa_QAEDU12"
+    ],
+    [
+      "qa_QAEDU05"
+    ],
+    [
+      "rel_07bd05c999b288",
+      "rel_0f406f17577273",
+      "rel_1d68a561352efa",
+      "rel_1fc6a203ae2f22",
+      "rel_212728c191a2c2",
+      "rel_3c8c9e9f962bd6",
+      "rel_701e44737d7093",
+      "rel_8356d8d5981c10",
+      "rel_bbbea457b1175f",
+      "rel_c22a3672f86dbd",
+      "rel_cf8b9eb0ca7bf4",
+      "rel_e41b57e6d3d8c0",
+      "rel_f0e5ad8d8488f9",
+      "rel_f7671d6e8e1cd3"
+    ],
+    [
+      "rel_0b369cc762e1cb"
+    ],
+    [
+      "rel_4143f8705e5fee"
+    ],
+    [
+      "rel_8eda795d1e2926"
+    ],
+    [
+      "rel_f503f72c07a4a2"
+    ]
+  ],
+  "method": "Louvain on documents sharing model-extracted lexical forms",
+  "seed": 43,
+  "edges": 63,
+  "community_count": 8,
+  "summary_chunks": 8,
+  "chunk_character_limit": 4200
+}

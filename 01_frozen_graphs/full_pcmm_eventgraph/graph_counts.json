@@ -1,0 +1,13 @@
+{
+  "documents_with_no_predicted_events": 0,
+  "failed_documents": 0,
+  "documents": 1672,
+  "events": 4329,
+  "argument_occurrences": 24071,
+  "steps": 9819,
+  "witnesses": 530,
+  "source_components": 22,
+  "lexical_forms": 6593,
+  "quotes": 8512,
+  "ambiguous_quotes": 1410
+}

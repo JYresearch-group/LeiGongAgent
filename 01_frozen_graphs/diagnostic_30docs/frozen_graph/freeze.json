@@ -1,0 +1,9 @@
+{
+  "views.json": "9f6a408d10e4ee6629ad133535b7e9c4bd0ce3c4e94ec8c9991ba56e043efc88",
+  "corpus.json": "56cb9c43a7b7ad5206de2f3801c71a7b1c8dc2f9902e6ac5ceb34c7aeb0ab53f",
+  "classical_questions.json": "61fb7b007bd62c6901ced61e9979c6adb33491626b9523b04a59cfd5cd20b711",
+  "main_oracle.json": "a6c2af5a6b5d0ced90c9f0c7606237a3d140e1ba0167beb31b8c3f80502f60a9",
+  "questions.json": "337d5fddb08b4980dca489992a01259b1f2dbbc799b49ef100ec34c96390ebbb",
+  "test_ids.json": "e07ef9f5e643b50e896ef430ba5055703f6c693aebc40fb076296c6d1da93567",
+  "classical_oracle.json": "5d78f01f8d95b01a203aead74153ad0675311eb4a88ce2ee0d052b3538c01fb2"
+}

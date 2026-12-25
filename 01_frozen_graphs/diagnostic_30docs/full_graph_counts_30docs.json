@@ -1,0 +1,14 @@
+{
+  "corpus_id": "4d7353322a797d74",
+  "documents": 30,
+  "counts": {
+    "events": 84,
+    "argument_occurrences": 811,
+    "steps": 194,
+    "documents_with_no_predicted_events": 4,
+    "failed_documents": 1
+  },
+  "nodes": 1904,
+  "edges": 3133,
+  "warning": "自动预测图，不是专家事件金标；事件计数不等于独立证据数"
+}
